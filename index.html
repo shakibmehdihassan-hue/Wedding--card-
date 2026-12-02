@@ -1,0 +1,2000 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>শুভ বিবাহ — রাজকীয় ৩ডি আমন্ত্রণপত্র</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700;800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --maroon-deep: #22030b;
+      --maroon-velvet: #470718;
+      --gold-bright: #fce596;
+      --gold-main: #d4af37;
+      --ivory: #fff8ea;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Hind Siliguri', sans-serif;
+      background:
+        radial-gradient(circle at 18% 14%, rgba(212, 175, 55, 0.16), transparent 42%),
+        radial-gradient(circle at 82% 18%, rgba(252, 229, 150, 0.12), transparent 45%),
+        linear-gradient(155deg, #180207 0%, #3a0614 44%, #1c0209 100%);
+      color: var(--ivory);
+      overflow-x: hidden;
+    }
+
+    .font-serif-bn {
+      font-family: 'Noto Serif Bengali', serif;
+    }
+
+    .font-tiro-bn {
+      font-family: 'Tiro Bangla', serif;
+    }
+
+    .royal-pattern {
+      background-image:
+        radial-gradient(rgba(212, 175, 55, 0.09) 1.2px, transparent 1.2px),
+        radial-gradient(rgba(255, 248, 234, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(110deg, #b88a1e 0%, #fff0b3 35%, #e5be49 55%, #fff6cc 78%, #a67a16 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldShine 5s linear infinite;
+    }
+
+    @keyframes goldShine {
+      0% { background-position: 0% center; }
+      100% { background-position: 220% center; }
+    }
+
+    .perspective-1200 {
+      perspective: 1200px;
+    }
+
+    /* Royal Envelope 3D Styling */
+    .envelope-wrapper {
+      width: min(92vw, 430px);
+      height: min(62vw, 285px);
+      cursor: pointer;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .envelope-wrapper:hover:not(.opened) {
+      transform: translateY(-6px) rotateX(6deg) rotateY(-4deg) scale(1.02);
+    }
+
+    .envelope-body {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #680b23 0%, #3d0514 60%, #26020b 100%);
+      border: 2px solid rgba(229, 190, 73, 0.65);
+      box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.72),
+        inset 0 0 28px rgba(252, 229, 150, 0.14);
+      overflow: visible;
+    }
+
+    .envelope-inner-card {
+      position: absolute;
+      left: 6%;
+      right: 6%;
+      bottom: 8%;
+      height: 82%;
+      border-radius: 14px;
+      background: linear-gradient(160deg, #fffaf0 0%, #f7ebd2 100%);
+      color: #360613;
+      border: 2px solid #d4af37;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      transition: transform 1s cubic-bezier(0.2, 0.9, 0.3, 1);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .envelope-wrapper.opened .envelope-inner-card {
+      transform: translateY(-58%) scale(1.03);
+      z-index: 6;
+    }
+
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .envelope-pocket::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #56081c 0%, #370412 100%);
+      clip-path: polygon(0 0, 50% 54%, 0 100%);
+      border-right: 1px solid rgba(229, 190, 73, 0.35);
+    }
+
+    .envelope-pocket::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(225deg, #5a091e 0%, #330310 100%);
+      clip-path: polygon(100% 0, 50% 54%, 100% 100%);
+      border-left: 1px solid rgba(229, 190, 73, 0.35);
+    }
+
+    .envelope-bottom-flap {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      background: linear-gradient(0deg, #2b020c 0%, #59091e 100%);
+      clip-path: polygon(0 100%, 50% 44%, 100% 100%);
+      z-index: 5;
+      pointer-events: none;
+      box-shadow: inset 0 2px 10px rgba(252, 229, 150, 0.25);
+    }
+
+    .envelope-top-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      background: linear-gradient(180deg, #7a0e29 0%, #4b0618 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      transition: transform 0.9s cubic-bezier(0.25, 1, 0.5, 1), z-index 0.1s linear 0.45s;
+      z-index: 7;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
+    }
+
+    .envelope-wrapper.opened .envelope-top-flap {
+      transform: rotateX(178deg);
+      z-index: 1;
+    }
+
+    .wax-seal {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      transform: translate(-50%, -50%);
+      width: 68px;
+      height: 68px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, #ffe89e 0%, #d4af37 52%, #7d5b10 100%);
+      border: 3px solid rgba(255, 248, 220, 0.8);
+      box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.55),
+        inset 0 2px 6px rgba(255, 255, 255, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #3a0613;
+      z-index: 8;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .envelope-wrapper.opened .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+      pointer-events: none;
+    }
+
+    /* Rising Balloons Layer */
+    #balloon-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 45;
+    }
+
+    .balloon-item {
+      position: absolute;
+      bottom: -140px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: floatBalloonUp var(--dur, 5.5s) cubic-bezier(0.22, 0.72, 0.35, 1) forwards;
+    }
+
+    .balloon-bulb {
+      width: var(--size, 46px);
+      height: calc(var(--size, 46px) * 1.18);
+      border-radius: 50% 50% 46% 46% / 54% 54% 42% 42%;
+      background: radial-gradient(circle at 30% 28%, rgba(255, 255, 255, 0.65) 0%, var(--b-color, #d4af37) 42%, var(--b-shade, #6b0921) 100%);
+      box-shadow:
+        inset -5px -8px 14px rgba(0, 0, 0, 0.28),
+        0 10px 22px rgba(0, 0, 0, 0.32);
+      position: relative;
+    }
+
+    .balloon-bulb::after {
+      content: "";
+      position: absolute;
+      bottom: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-bottom: 8px solid var(--b-shade, #6b0921);
+    }
+
+    .balloon-string {
+      width: 1.5px;
+      height: 54px;
+      background: linear-gradient(180deg, rgba(252, 229, 150, 0.85), rgba(252, 229, 150, 0.1));
+    }
+
+    @keyframes floatBalloonUp {
+      0% {
+        transform: translate3d(0, 0, 0) rotate(var(--rot-start, -6deg));
+        opacity: 0;
+      }
+      12% {
+        opacity: 1;
+      }
+      50% {
+        transform: translate3d(var(--sway, 28px), -55vh, 0) rotate(var(--rot-mid, 8deg));
+        opacity: 0.96;
+      }
+      100% {
+        transform: translate3d(calc(var(--sway, 28px) * -0.6), -122vh, 0) rotate(var(--rot-end, -5deg));
+        opacity: 0;
+      }
+    }
+
+    /* Wedding Gate & Sequential Car Stage */
+    .stage-scene {
+      position: relative;
+      border-radius: 26px;
+      background:
+        radial-gradient(circle at 75% 22%, rgba(255, 232, 150, 0.16), transparent 40%),
+        linear-gradient(180deg, #270510 0%, #43081a 52%, #23060d 52%, #140307 100%);
+      border: 1.5px solid rgba(229, 190, 73, 0.45);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+    }
+
+    .royal-road {
+      position: relative;
+      height: 112px;
+      background: linear-gradient(180deg, #2b131b 0%, #19090e 100%);
+      border-top: 3px solid rgba(212, 175, 55, 0.55);
+      border-bottom: 2px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .road-carpet {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 14px;
+      height: 16px;
+      background: repeating-linear-gradient(
+        90deg,
+        #8f1431 0px,
+        #8f1431 28px,
+        #d4af37 28px,
+        #d4af37 32px
+      );
+      opacity: 0.72;
+    }
+
+    .road-dashes {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 56px;
+      height: 4px;
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(252, 229, 150, 0.65) 0px,
+        rgba(252, 229, 150, 0.65) 26px,
+        transparent 26px,
+        transparent 52px
+      );
+    }
+
+    .car-unit {
+      position: absolute;
+      bottom: 22px;
+      left: -230px;
+      width: 196px;
+      transition: left 1.35s cubic-bezier(0.22, 0.88, 0.32, 1), transform 0.3s ease;
+      z-index: 12;
+      filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.65));
+    }
+
+    .car-unit.parked-at-gate {
+      animation: gentleIdleBob 2.4s ease-in-out infinite;
+    }
+
+    @keyframes gentleIdleBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+
+    .wheel-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: wheelRotate 0.7s linear infinite;
+    }
+
+    .car-unit.parked-at-gate .wheel-spin {
+      animation-play-state: paused;
+    }
+
+    @keyframes wheelRotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .gate-bulb {
+      animation: bulbPulse 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes bulbPulse {
+      0% { opacity: 0.45; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1.15); }
+    }
+
+    .tilt-card {
+      transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+      transform-style: preserve-3d;
+    }
+
+    /* Slightly larger than passport size (148x185px) */
+    .portrait-frame {
+      width: 148px;
+      height: 185px;
+      border-radius: 18px;
+      border: 3px solid #e5be49;
+      box-shadow:
+        0 14px 28px rgba(0, 0, 0, 0.58),
+        0 0 0 4px rgba(212, 175, 55, 0.16);
+      overflow: hidden;
+      background: linear-gradient(145deg, #3a0614, #1b0208);
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1d030a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(212, 175, 55, 0.45);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="royal-pattern min-h-screen flex flex-col">
+
+  <!-- Rising Balloons Overlay -->
+  <div id="balloon-layer" aria-hidden="true"></div>
+
+  <!-- Toast Banner -->
+  <div id="toast-banner" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden transition-all duration-300">
+    <div class="px-5 py-2.5 rounded-full bg-[#2b040f]/95 border border-[#e5be49] text-[#fff3c4] text-sm sm:text-base shadow-2xl flex items-center gap-2.5 backdrop-blur-md">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#f5cf5b] animate-ping"></span>
+      <span id="toast-text"></span>
+    </div>
+  </div>
+
+  <!-- Top Header Bar -->
+  <header class="w-full max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-3 flex flex-wrap items-center justify-between gap-3 relative z-30">
+    <div class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#ffe699] via-[#d4af37] to-[#7c5a10] p-[2px] shadow-lg">
+        <div class="w-full h-full rounded-[14px] bg-[#2a040e] flex items-center justify-center text-[#fce596] font-serif-bn font-bold text-lg">
+          ❀
+        </div>
+      </div>
+      <div>
+        <p class="text-xs sm:text-sm tracking-wide text-[#f0cf75]">রাজকীয় ৩ডি ডিজিটাল আমন্ত্রণপত্র</p>
+        <h1 class="font-serif-bn font-bold text-base sm:text-lg gold-gradient-text">শুভ বিবাহ • ওয়েডিং ইনভিটেশন</h1>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2 sm:gap-3">
+      <span id="mode-badge" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#3c0716]/90 border border-[#d4af37]/50 text-[#fce596]">
+        অতিথি ভিউ (View-Only)
+      </span>
+      <button
+        id="open-editor-btn"
+        type="button"
+        class="px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-[#d4af37] via-[#f3d373] to-[#b8891e] text-[#28040e] shadow-lg hover:brightness-105 active:scale-95 transition cursor-pointer"
+      >
+        এডিটর প্যানেল
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="w-full max-w-6xl mx-auto px-4 sm:px-6 pb-14 flex-1 flex flex-col items-center">
+
+    <!-- STEP 1: SEALED ROYAL ENVELOPE STAGE -->
+    <section id="envelope-stage" class="w-full py-8 sm:py-14 flex flex-col items-center justify-center text-center">
+      <p class="font-tiro-bn text-lg sm:text-2xl text-[#fce596] mb-2 tracking-wide">
+        ﴿ বিসমিল্লাহির রাহমানির রাহিম ﴾
+      </p>
+      <p class="text-sm sm:text-base text-[#f5dfc0]/85 max-w-xl mb-8">
+        আপনার প্রতি আমাদের সশ্রদ্ধ ও আন্তরিক আমন্ত্রণ। নিচের রাজকীয় খামটির ওপর ক্লিক করে আমন্ত্রণপত্রটি খুলুন।
+      </p>
+
+      <div class="perspective-1200 flex flex-col items-center">
+        <div id="royal-envelope" class="envelope-wrapper" role="button" tabindex="0" aria-label="খামটি খুলতে ক্লিক করুন">
+          <div class="envelope-body">
+            <div class="envelope-top-flap"></div>
+
+            <div class="envelope-inner-card">
+              <span class="text-[11px] uppercase tracking-widest text-[#8b1834] font-semibold">সাদর আমন্ত্রণ</span>
+              <p id="envelope-guest-preview" class="font-serif-bn font-bold text-lg sm:text-2xl text-[#340512] mt-1 line-clamp-1">
+                মেহেদী হাসান সাকিব
+              </p>
+              <span class="text-xs text-[#6e3b12] mt-1">শুভ বিবাহের রাজকীয় আয়োজন</span>
+            </div>
+
+            <div class="envelope-pocket"></div>
+            <div class="envelope-bottom-flap"></div>
+
+            <div class="wax-seal" title="খাম খুলুন">
+              <span class="font-serif-bn font-bold text-xl">♛</span>
+            </div>
+          </div>
+        </div>
+
+        <button
+          id="open-envelope-cta"
+          type="button"
+          class="mt-8 px-6 py-3 rounded-full bg-gradient-to-r from-[#5e0b22] via-[#8c1334] to-[#5e0b22] border border-[#e5be49] text-[#fff1be] font-semibold text-sm sm:text-base shadow-xl hover:scale-105 active:scale-95 transition cursor-pointer"
+        >
+          খামটি খুলতে ক্লিক করুন ✦
+        </button>
+      </div>
+    </section>
+
+    <!-- STEP 2: REVEALED GUEST NAME + SINGLE ROYAL GATE + 5 SEQUENTIAL FLOWER CARS -->
+    <section id="invitation-experience" class="w-full hidden flex-col gap-8 sm:gap-10 mt-2">
+
+      <!-- Guest Name Reveal Banner -->
+      <div class="tilt-card rounded-3xl bg-gradient-to-br from-[#4f081b]/95 via-[#2e0410]/95 to-[#450717]/95 border border-[#e5be49]/60 p-6 sm:p-8 text-center shadow-2xl relative overflow-hidden">
+        <p class="text-xs sm:text-sm tracking-widest text-[#f3d373] font-medium">
+          ✿ সাদর ও রাজকীয় আমন্ত্রণ ✿
+        </p>
+        <p class="font-serif-bn text-base sm:text-xl text-[#ffe8a3] mt-2">
+          জনাব / জনাবা,
+        </p>
+        <h2 id="revealed-guest-name" class="font-serif-bn font-extrabold text-2xl sm:text-4xl md:text-5xl gold-gradient-text mt-1 py-1">
+          মেহেদী হাসান সাকিব
+        </h2>
+        <p id="revealed-event-title" class="text-sm sm:text-lg text-[#fff3d6]/90 mt-2 max-w-2xl mx-auto">
+          আমাদের পরিবারে শুভ বিবাহ ও বরযাত্রার আনন্দঘন উৎসবে আপনার উপস্থিতি একান্ত কাম্য
+        </p>
+      </div>
+
+      <!-- SINGLE ROYAL WEDDING GATE + 5 SEQUENTIAL CARS STAGE -->
+      <div class="stage-scene p-4 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-[#630b24] border border-[#e5be49]/50 text-[#fce596]">
+              একটি রাজকীয় বিয়ের গেট • সিরিয়াল মোতাবেক ৫টি ফুলসজ্জিত গাড়ি
+            </span>
+            <h3 class="font-serif-bn font-bold text-xl sm:text-2xl text-[#fff5dc] mt-2">
+              বরযাত্রীর শুভ আগমন যাত্রা
+            </h3>
+          </div>
+
+          <div class="flex items-center gap-2 self-start sm:self-auto">
+            <span id="car-step-counter" class="px-3.5 py-1.5 rounded-xl bg-[#1d030a] border border-[#d4af37]/50 text-[#fce596] text-xs sm:text-sm font-bold">
+              গাড়ি ১ / ৫
+            </span>
+            <button
+              id="auto-play-cars-btn"
+              type="button"
+              class="px-3.5 py-1.5 rounded-xl bg-[#3d0615] hover:bg-[#54091e] border border-[#d4af37]/50 text-[#fff2cc] text-xs sm:text-sm font-medium transition cursor-pointer"
+            >
+              অটো সিরিয়াল চালু
+            </button>
+          </div>
+        </div>
+
+        <!-- 5 Car Step Pills -->
+        <div id="car-pills" class="grid grid-cols-5 gap-1.5 sm:gap-3 mb-6"></div>
+
+        <!-- Visual Stage: Single Royal Gate on the Right + Sequential Car Moving Along Road -->
+        <div class="relative w-full min-h-[255px] sm:min-h-[285px] rounded-2xl bg-gradient-to-b from-[#2e0613]/70 via-[#3f091a]/50 to-transparent border border-[#d4af37]/25 flex flex-col justify-end overflow-hidden pt-6">
+
+          <div class="px-4 text-center mb-auto z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-[#24030c]/85 border border-[#e5be49]/40 text-xs sm:text-sm text-[#ffe69c]">
+              <span>❀</span>
+              <span id="stage-status-label">১ম গাড়ি বিয়ের গেটের দিকে এগিয়ে আসছে...</span>
+              <span>❀</span>
+            </div>
+          </div>
+
+          <!-- SINGLE GRAND ROYAL WEDDING GATE -->
+          <div id="single-royal-gate" class="absolute right-3 sm:right-8 bottom-[76px] z-20 select-none pointer-events-none" aria-label="রাজকীয় বিয়ের গেট">
+            <svg width="136" height="175" viewBox="0 0 150 190" class="w-[108px] sm:w-[142px] h-auto drop-shadow-[0_10px_20px_rgba(0,0,0,0.75)]">
+              <defs>
+                <linearGradient id="gateGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#fff0ad" />
+                  <stop offset="50%" stop-color="#d4af37" />
+                  <stop offset="100%" stop-color="#876312" />
+                </linearGradient>
+                <linearGradient id="gateArch" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#7c0d29" />
+                  <stop offset="100%" stop-color="#360411" />
+                </linearGradient>
+              </defs>
+
+              <rect x="14" y="54" width="18" height="132" rx="4" fill="url(#gateGold)" stroke="#4a0717" stroke-width="1.5" />
+              <rect x="118" y="54" width="18" height="132" rx="4" fill="url(#gateGold)" stroke="#4a0717" stroke-width="1.5" />
+
+              <rect x="12" y="76" width="22" height="6" rx="2" fill="#6b0921" />
+              <rect x="12" y="132" width="22" height="6" rx="2" fill="#6b0921" />
+              <rect x="116" y="76" width="22" height="6" rx="2" fill="#6b0921" />
+              <rect x="116" y="132" width="22" height="6" rx="2" fill="#6b0921" />
+
+              <path d="M8 62 Q75 4 142 62 L134 72 Q75 22 16 72 Z" fill="url(#gateArch)" stroke="url(#gateGold)" stroke-width="3" />
+              <circle cx="75" cy="14" r="8" fill="url(#gateGold)" />
+              <path d="M67 24 L75 14 L83 24 Z" fill="#ffe89e" />
+
+              <rect x="36" y="34" width="78" height="22" rx="7" fill="#2a030d" stroke="url(#gateGold)" stroke-width="2" />
+              <text x="75" y="49" text-anchor="middle" fill="#ffe9a3" font-size="11" font-weight="bold" font-family="'Hind Siliguri', sans-serif">
+                শুভ বিবাহ গেট
+              </text>
+
+              <circle cx="34" cy="54" r="6" fill="#fff8eb" />
+              <circle cx="42" cy="59" r="5" fill="#f7b733" />
+              <circle cx="52" cy="46" r="6" fill="#ff5e7e" />
+              <circle cx="116" cy="54" r="6" fill="#fff8eb" />
+              <circle cx="108" cy="59" r="5" fill="#f7b733" />
+              <circle cx="98" cy="46" r="6" fill="#ff5e7e" />
+
+              <path d="M32 68 Q75 94 118 68" fill="none" stroke="rgba(255,235,165,0.65)" stroke-width="1.5" stroke-dasharray="3 3" />
+              <circle class="gate-bulb" cx="48" cy="76" r="3.5" fill="#fff3b0" />
+              <circle class="gate-bulb" cx="62" cy="81" r="3.5" fill="#ffd166" style="animation-delay:0.25s" />
+              <circle class="gate-bulb" cx="75" cy="83" r="4" fill="#fff7cc" style="animation-delay:0.5s" />
+              <circle class="gate-bulb" cx="88" cy="81" r="3.5" fill="#ffd166" style="animation-delay:0.75s" />
+              <circle class="gate-bulb" cx="102" cy="76" r="3.5" fill="#fff3b0" style="animation-delay:1s" />
+            </svg>
+          </div>
+
+          <!-- ROADWAY WHERE CARS ARRIVE ONE BY ONE -->
+          <div class="royal-road w-full">
+            <div class="road-carpet"></div>
+            <div class="road-dashes"></div>
+
+            <div id="sequential-car" class="car-unit" aria-label="ফুলসজ্জিত বরযাত্রীর গাড়ি">
+              <svg width="196" height="96" viewBox="0 0 210 105">
+                <defs>
+                  <linearGradient id="carBodyGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fffdf8" />
+                    <stop offset="65%" stop-color="#f5ead4" />
+                    <stop offset="100%" stop-color="#d8c39e" />
+                  </linearGradient>
+                  <linearGradient id="goldRibbonGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#b8891e" />
+                    <stop offset="50%" stop-color="#fff0ad" />
+                    <stop offset="100%" stop-color="#b8891e" />
+                  </linearGradient>
+                </defs>
+
+                <ellipse cx="105" cy="92" rx="82" ry="6" fill="rgba(0,0,0,0.55)" />
+
+                <path d="M44 26 Q86 14 134 24 Q162 29 180 45" fill="none" stroke="#2f6f3e" stroke-width="5" stroke-linecap="round" />
+                <circle cx="52" cy="24" r="5.5" fill="#ffffff" />
+                <circle cx="64" cy="21" r="5" fill="#ff6b8b" />
+                <circle cx="76" cy="19" r="5.5" fill="#ffd166" />
+                <circle cx="88" cy="18" r="5" fill="#ffffff" />
+                <circle cx="100" cy="19" r="5.5" fill="#ff6b8b" />
+                <circle cx="114" cy="21" r="5" fill="#ffffff" />
+                <circle cx="128" cy="24" r="5.5" fill="#ffd166" />
+                <circle cx="144" cy="29" r="5" fill="#ffffff" />
+                <circle cx="160" cy="36" r="5.5" fill="#ff6b8b" />
+                <circle cx="174" cy="43" r="5" fill="#ffd166" />
+
+                <path d="M22 76 L22 52 Q22 44 31 44 L44 44 L58 26 Q63 22 71 22 L134 22 Q142 22 148 29 L164 46 L184 48 Q192 50 192 58 L192 76 Z"
+                      fill="url(#carBodyGrad)" stroke="#7c0d29" stroke-width="2.2" />
+
+                <rect x="24" y="61" width="166" height="7" rx="3" fill="#6b0921" />
+                <rect x="24" y="62.5" width="166" height="2" fill="url(#goldRibbonGrad)" />
+
+                <path d="M62 28 L86 28 L86 44 L50 44 Z" fill="#291622" opacity="0.88" />
+                <path d="M92 28 L118 28 L118 44 L92 44 Z" fill="#291622" opacity="0.88" />
+                <path d="M124 28 L135 28 L149 44 L124 44 Z" fill="#291622" opacity="0.88" />
+
+                <circle cx="105" cy="54" r="9.5" fill="#4a0717" stroke="#f3d373" stroke-width="1.5" />
+                <text id="car-badge-number" x="105" y="58" text-anchor="middle" fill="#ffe9a3" font-size="11" font-weight="bold" font-family="'Hind Siliguri', sans-serif">
+                  ১
+                </text>
+
+                <circle cx="189" cy="55" r="4" fill="#fff5b8" />
+                <polygon points="192,55 209,46 209,64" fill="rgba(255, 240, 160, 0.22)" />
+
+                <g class="wheel-spin">
+                  <circle cx="158" cy="77" r="14" fill="#1b1418" stroke="#d4af37" stroke-width="2" />
+                  <circle cx="158" cy="77" r="6" fill="#d4af37" />
+                </g>
+
+                <g class="wheel-spin">
+                  <circle cx="58" cy="77" r="14" fill="#1b1418" stroke="#d4af37" stroke-width="2" />
+                  <circle cx="58" cy="77" r="6" fill="#d4af37" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Current Arrived Car Royal Message Card -->
+        <div id="active-car-card" class="mt-6 rounded-2xl bg-[#26030c]/90 border border-[#e5be49]/55 p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2.5">
+              <span id="active-car-tag" class="px-3 py-0.5 rounded-full text-xs font-bold bg-gradient-to-r from-[#d4af37] to-[#f4d476] text-[#28040e]">
+                ১ম গাড়ি • অগ্রদূত ফুলসজ্জিত মাইক্রো
+              </span>
+              <span id="active-car-status" class="text-xs text-[#f2cf74]">গেটের সামনে উপস্থিত</span>
+            </div>
+            <h4 id="active-car-title" class="font-serif-bn font-bold text-lg sm:text-2xl text-[#fff6dc]">
+              ১ম গাড়ি রাজকীয় বিয়ের গেটে পৌঁছেছে
+            </h4>
+            <p id="active-car-message" class="text-sm sm:text-base text-[#f7e5c4] leading-relaxed">
+              সাদা রজনীগন্ধা ও সোনালী ফিতায় সাজানো ১ম গাড়ি গেটে থেমে বরযাত্রীর শুভ আগমনের বার্তা দিচ্ছে।
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2.5 shrink-0">
+            <button
+              id="prev-car-btn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl bg-[#3c0615] hover:bg-[#52091e] border border-[#d4af37]/45 text-[#fce596] text-sm font-semibold transition cursor-pointer"
+            >
+              আবার শুরু করুন ↺
+            </button>
+            <button
+              id="next-car-btn"
+              type="button"
+              class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#d4af37] via-[#f5d77f] to-[#b9891e] text-[#26030c] text-sm font-bold shadow-lg hover:brightness-105 active:scale-95 transition cursor-pointer"
+            >
+              পরবর্তী গাড়ি →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GROOM & BRIDE PROFILES WITH PASSPORT+ PORTRAIT FRAMES (148x185px) -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- GROOM PROFILE -->
+        <div class="tilt-card rounded-3xl bg-gradient-to-br from-[#4d081b]/95 via-[#2c0410]/95 to-[#21020a] border-2 border-[#e5be49]/60 p-5 sm:p-7 shadow-2xl">
+          <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
+            <div class="portrait-frame">
+              <img id="groom-photo-img" alt="বরের ছবি" />
+            </div>
+            <div class="flex-1 text-center sm:text-left space-y-2">
+              <span class="inline-block px-3 py-0.5 rounded-full text-xs font-bold bg-[#6b0b25] border border-[#e5be49]/50 text-[#ffe69c]">
+                ♛ বর (Groom)
+              </span>
+              <h3 id="groom-detail-name" class="font-serif-bn font-extrabold text-2xl sm:text-3xl gold-gradient-text">
+                তানভীর আহমেদ
+              </h3>
+              <p id="groom-parents" class="text-xs sm:text-sm text-[#fff1cc]"></p>
+              <p id="groom-bio" class="text-xs sm:text-sm text-[#f5dec0]/90"></p>
+              <p id="groom-address" class="text-xs sm:text-sm text-[#f5dec0]/90"></p>
+              <p id="groom-quote" class="font-tiro-bn italic text-xs sm:text-sm text-[#ffe399] pt-1 border-t border-[#e5be49]/20"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BRIDE PROFILE -->
+        <div class="tilt-card rounded-3xl bg-gradient-to-br from-[#4d081b]/95 via-[#2c0410]/95 to-[#21020a] border-2 border-[#e5be49]/60 p-5 sm:p-7 shadow-2xl">
+          <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
+            <div class="portrait-frame">
+              <img id="bride-photo-img" alt="কনের ছবি" />
+            </div>
+            <div class="flex-1 text-center sm:text-left space-y-2">
+              <span class="inline-block px-3 py-0.5 rounded-full text-xs font-bold bg-[#6b0b25] border border-[#e5be49]/50 text-[#ffe69c]">
+                ❀ কনে (Bride)
+              </span>
+              <h3 id="bride-detail-name" class="font-serif-bn font-extrabold text-2xl sm:text-3xl gold-gradient-text">
+                নুসরাত জাহান
+              </h3>
+              <p id="bride-parents" class="text-xs sm:text-sm text-[#fff1cc]"></p>
+              <p id="bride-bio" class="text-xs sm:text-sm text-[#f5dec0]/90"></p>
+              <p id="bride-address" class="text-xs sm:text-sm text-[#f5dec0]/90"></p>
+              <p id="bride-quote" class="font-tiro-bn italic text-xs sm:text-sm text-[#ffe399] pt-1 border-t border-[#e5be49]/20"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3: CEREMONIES, VENUE, MAP, RSVP & HOST FAMILY -->
+      <section class="tilt-card rounded-3xl bg-gradient-to-b from-[#490719]/95 via-[#2b040f]/98 to-[#1e0209] border-2 border-[#e5be49]/65 p-6 sm:p-10 shadow-2xl">
+        <div class="text-center border-b border-[#e5be49]/25 pb-7">
+          <p class="font-tiro-bn text-lg sm:text-xl text-[#f5d57a]">✦ শুভ পরিণয় আমন্ত্রণ ✦</p>
+          <p class="text-xs sm:text-sm text-[#f4dec0]/80 mt-2">
+            পরম করুণাময় সৃষ্টিকর্তার অশেষ কৃপায় আমাদের দুই পরিবারের শুভ মিলন উপলক্ষে
+          </p>
+
+          <div class="mt-5 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5">
+            <h2 id="card-groom-name" class="font-serif-bn font-extrabold text-2xl sm:text-4xl gold-gradient-text">
+              তানভীর আহমেদ
+            </h2>
+            <span class="font-serif-bn text-xl sm:text-2xl text-[#f5d57a]">&amp;</span>
+            <h2 id="card-bride-name" class="font-serif-bn font-extrabold text-2xl sm:text-4xl gold-gradient-text">
+              নুসরাত জাহান
+            </h2>
+          </div>
+
+          <p id="card-subtitle" class="text-sm sm:text-base text-[#ffe8b3] mt-3">
+            শুভ বিবাহ ও বরযাত্রা সংবর্ধনা অনুষ্ঠানে সপরিবারে সবান্ধব আমন্ত্রণ জানাচ্ছি
+          </p>
+        </div>
+
+        <!-- 3 Ceremonies: Halud, Nikah/Wedding, Walima/Reception -->
+        <div class="mt-7">
+          <h3 class="font-serif-bn font-bold text-lg sm:text-2xl text-center text-[#fce596] mb-4">
+            অনুষ্ঠানসমূহের সময়সূচি
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-[#24030c]/85 border border-[#d4af37]/35 p-4 text-center">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#590a20] text-[#ffe599]">১ম পর্ব</span>
+              <h4 class="font-serif-bn font-bold text-base sm:text-lg text-[#fff5dc] mt-2">গায়ে হলুদ সন্ধ্যা</h4>
+              <p id="ceremony-holud-time" class="text-xs sm:text-sm text-[#f3d373] mt-1"></p>
+              <p id="ceremony-holud-venue" class="text-xs text-[#f0d8b6]/85 mt-1"></p>
+            </div>
+
+            <div class="rounded-2xl bg-[#2e0510]/95 border-2 border-[#e5be49]/60 p-4 text-center shadow-lg">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#d4af37] text-[#28040e]">২য় পর্ব • মূল আয়োজন</span>
+              <h4 class="font-serif-bn font-bold text-base sm:text-lg text-[#ffe8a3] mt-2">আকদ, বরযাত্রা ও বিবাহ</h4>
+              <p id="ceremony-wedding-time" class="text-xs sm:text-sm text-[#fff2be] font-semibold mt-1"></p>
+              <p id="ceremony-wedding-venue" class="text-xs text-[#f5dec0] mt-1"></p>
+            </div>
+
+            <div class="rounded-2xl bg-[#24030c]/85 border border-[#d4af37]/35 p-4 text-center">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#590a20] text-[#ffe599]">৩য় পর্ব</span>
+              <h4 class="font-serif-bn font-bold text-base sm:text-lg text-[#fff5dc] mt-2">বৌভাত / রিসেপশন</h4>
+              <p id="ceremony-boubhat-time" class="text-xs sm:text-sm text-[#f3d373] mt-1"></p>
+              <p id="ceremony-boubhat-venue" class="text-xs text-[#f0d8b6]/85 mt-1"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Details Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 my-8">
+          <div class="rounded-2xl bg-[#24030c]/80 border border-[#d4af37]/35 p-5 text-center">
+            <div class="text-2xl mb-1.5">🗓️</div>
+            <h3 class="font-serif-bn font-bold text-base text-[#fce596]">মূল বিবাহের তারিখ ও সময়</h3>
+            <p id="card-datetime" class="text-sm sm:text-base text-[#fff4dc] mt-1.5 font-medium"></p>
+          </div>
+
+          <div class="rounded-2xl bg-[#24030c]/80 border border-[#d4af37]/35 p-5 text-center">
+            <div class="text-2xl mb-1.5">🏛️</div>
+            <h3 class="font-serif-bn font-bold text-base text-[#fce596]">ভেন্যু ও ম্যাপ</h3>
+            <p id="card-venue" class="text-sm sm:text-base text-[#fff4dc] mt-1.5 font-medium"></p>
+            <a
+              id="card-map-link"
+              href="https://maps.google.com/?q=Gulshan+Avenue+Dhaka"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block mt-3 px-3.5 py-1.5 rounded-lg bg-[#4d081b] hover:bg-[#660c25] border border-[#e5be49]/50 text-xs text-[#ffe79e] font-semibold transition"
+            >
+              গুগল ম্যাপে দেখুন ↗
+            </a>
+          </div>
+
+          <div class="rounded-2xl bg-[#24030c]/80 border border-[#d4af37]/35 p-5 text-center">
+            <div class="text-2xl mb-1.5">💐</div>
+            <h3 class="font-serif-bn font-bold text-base text-[#fce596]">বিশেষ আকর্ষণ ও যোগাযোগ</h3>
+            <p class="text-sm text-[#fff4dc] mt-1.5 font-medium">
+              ফুলসজ্জিত ৫টি গাড়ির সিরিয়াল আগমন
+            </p>
+            <p id="card-contact" class="text-xs sm:text-sm text-[#f3d373] mt-1.5"></p>
+          </div>
+        </div>
+
+        <!-- RSVP Confirmation -->
+        <div class="rounded-2xl bg-[#26040e]/90 border border-[#e5be49]/40 p-5 text-center mb-6">
+          <p class="font-serif-bn font-bold text-base text-[#fce596]">আপনার উপস্থিতি / শুভেচ্ছা জানান (RSVP)</p>
+          <div class="mt-3 flex flex-wrap items-center justify-center gap-2.5">
+            <button type="button" data-rsvp="অবশ্যই আসব" class="rsvp-btn px-4 py-2 rounded-xl bg-[#3c0615] hover:bg-[#570a20] border border-[#e5be49]/45 text-xs sm:text-sm text-[#fff3cf] cursor-pointer">
+              অবশ্যই আসব ✓
+            </button>
+            <button type="button" data-rsvp="ইনশাআল্লাহ আসব" class="rsvp-btn px-4 py-2 rounded-xl bg-[#3c0615] hover:bg-[#570a20] border border-[#e5be49]/45 text-xs sm:text-sm text-[#fff3cf] cursor-pointer">
+              ইনশাআল্লাহ আসব ✦
+            </button>
+            <button type="button" data-rsvp="দোয়া প্রার্থী" class="rsvp-btn px-4 py-2 rounded-xl bg-[#3c0615] hover:bg-[#570a20] border border-[#e5be49]/45 text-xs sm:text-sm text-[#fff3cf] cursor-pointer">
+              দোয়া প্রার্থী ❀
+            </button>
+          </div>
+          <p id="rsvp-status-text" class="text-xs text-[#f5d57a] mt-2.5"></p>
+        </div>
+
+        <!-- Host Family -->
+        <div class="rounded-2xl bg-[#1d0209]/85 border border-[#e5be49]/30 p-5 sm:p-7 text-center">
+          <p class="text-xs uppercase tracking-wider text-[#e8c668]">বিনীত আমন্ত্রণকারী</p>
+          <p id="card-host-family" class="font-serif-bn font-bold text-lg sm:text-2xl text-[#fff6df] mt-1.5"></p>
+          <p class="text-xs sm:text-sm text-[#edd6b2]/85 mt-2 max-w-xl mx-auto">
+            আপনাদের দোয়া, ভালোবাসা ও উপস্থিতি আমাদের নবদম্পতির জীবনকে করবে আরও আনন্দময় ও আশীর্বাদধন্য।
+          </p>
+        </div>
+
+        <!-- Bottom Actions -->
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+          <button
+            id="replay-btn"
+            type="button"
+            class="px-5 py-2.5 rounded-xl bg-[#3c0615] hover:bg-[#53091f] border border-[#e5be49]/55 text-[#fce596] text-sm font-semibold transition cursor-pointer"
+          >
+            খাম ও যাত্রা আবার দেখুন ↺
+          </button>
+          <button
+            id="copy-guest-link-quick-btn"
+            type="button"
+            class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#d4af37] via-[#f4d476] to-[#b8891e] text-[#28040e] text-sm font-bold shadow-lg hover:brightness-105 transition cursor-pointer"
+          >
+            অতিথি ভিউ লিংক কপি করুন
+          </button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- PIN MODAL -->
+  <div id="pin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="w-full max-w-md rounded-3xl bg-gradient-to-b from-[#450718] to-[#23030b] border-2 border-[#e5be49]/65 p-6 sm:p-7 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-serif-bn font-bold text-xl text-[#fce596]">মালিক / এডিটর পিন যাচাই</h3>
+        <button id="close-pin-modal" type="button" class="text-[#f5dfa8] hover:text-white text-xl leading-none cursor-pointer">✕</button>
+      </div>
+      <p class="text-sm text-[#f4dec0]/85 mb-4">
+        শুধুমাত্র আপনি যেন পাই টু পাই এডিট করতে পারেন এবং অতিথিদের লিংক View-Only থাকে, সেজন্য এডিটর পিন দিন (ডিফল্ট পিন: <span class="font-bold text-[#fce596]">2026</span>)।
+      </p>
+      <form id="pin-form" class="space-y-4">
+        <div>
+          <label for="editor-pin-input" class="block text-xs sm:text-sm text-[#fce596] mb-1.5">এডিটর পিন লিখুন</label>
+          <input
+            id="editor-pin-input"
+            type="password"
+            inputmode="numeric"
+            required
+            placeholder="যেমন: 2026"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/50 text-[#fff6df] focus:outline-none focus:border-[#ffe28a]"
+          />
+          <p id="pin-error-msg" class="text-xs text-rose-300 mt-1.5 hidden">ভুল পিন! সঠিক এডিটর পিন দিন।</p>
+        </div>
+        <div class="flex justify-end gap-2.5 pt-1">
+          <button type="button" id="cancel-pin-btn" class="px-4 py-2 rounded-xl bg-[#340512] text-[#f5dfb6] text-sm cursor-pointer">বাতিল</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-gradient-to-r from-[#d4af37] to-[#f3d373] text-[#28040e] font-bold text-sm cursor-pointer">প্রবেশ করুন</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- PRIVATE EDITOR DRAWER -->
+  <div id="editor-drawer" class="fixed inset-0 z-50 hidden justify-end bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-2xl h-full overflow-y-auto bg-gradient-to-b from-[#3c0615] via-[#26030c] to-[#190207] border-l-2 border-[#e5be49]/65 p-5 sm:p-7 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-[#e5be49]/25 pb-4 mb-6">
+        <div>
+          <span class="text-xs px-2.5 py-0.5 rounded-full bg-[#680c25] text-[#fce596] border border-[#e5be49]/40">
+            প্রাইভেট এডিটর • শুধু আপনার জন্য
+          </span>
+          <h3 class="font-serif-bn font-bold text-xl sm:text-2xl text-[#fff5dc] mt-1">পাই টু পাই ইনভিটেশন এডিটর</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="reset-default-btn" type="button" class="px-3 py-1.5 rounded-xl bg-[#2c040f] border border-[#d4af37]/40 text-[#f3d373] text-xs font-semibold hover:bg-[#410617] cursor-pointer">
+            ডিফল্ট তথ্য
+          </button>
+          <button id="close-editor-btn" type="button" class="px-3 py-1.5 rounded-xl bg-[#4d081b] text-[#fce596] text-sm font-semibold hover:bg-[#660c24] cursor-pointer">
+            বন্ধ করুন ✕
+          </button>
+        </div>
+      </div>
+
+      <form id="editor-form" class="space-y-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs text-[#fce596] mb-1">আমন্ত্রিত অতিথির নাম (খামে ক্লিক করলে উঠবে)</label>
+            <input id="edit-guest-name" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs text-[#fce596] mb-1">নতুন এডিটর পিন</label>
+            <input id="edit-pin" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+          </div>
+        </div>
+
+        <!-- Groom Details -->
+        <div class="rounded-2xl bg-[#26030c]/90 border border-[#e5be49]/35 p-4 space-y-3">
+          <h4 class="font-serif-bn font-bold text-sm sm:text-base text-[#fce596]">বরের (Groom) ডিটেইলস ও ছবি</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">বরের পূর্ণ নাম</label>
+              <input id="edit-groom-name" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">বরের পিতা ও মাতা</label>
+              <input id="edit-groom-parents" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">শিক্ষা ও পরিচয়</label>
+              <input id="edit-groom-bio" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">ঠিকানা (বর্তমান ও স্থায়ী)</label>
+              <input id="edit-groom-address" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs text-[#f3d373] mb-1">বরের বিশেষ উক্তি</label>
+            <input id="edit-groom-quote" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">ডিভাইস থেকে বরের ছবি আপলোড</label>
+              <input id="edit-groom-photo-file" type="file" accept="image/*" class="w-full text-xs text-[#f5dec0] file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-[#d4af37] file:text-[#28040e] file:font-semibold" />
+            </div>
+            <div class="flex items-end">
+              <button id="clear-groom-photo-btn" type="button" class="px-3 py-2 rounded-xl bg-[#3b0615] border border-[#d4af37]/40 text-xs text-[#fce596] cursor-pointer">
+                ডিফল্ট পোর্ট্রেট ব্যবহার করুন
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bride Details -->
+        <div class="rounded-2xl bg-[#26030c]/90 border border-[#e5be49]/35 p-4 space-y-3">
+          <h4 class="font-serif-bn font-bold text-sm sm:text-base text-[#fce596]">কনের (Bride) ডিটেইলস ও ছবি</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">কনের পূর্ণ নাম</label>
+              <input id="edit-bride-name" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">কনের পিতা ও মাতা</label>
+              <input id="edit-bride-parents" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">শিক্ষা ও পরিচয়</label>
+              <input id="edit-bride-bio" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">ঠিকানা (বর্তমান ও স্থায়ী)</label>
+              <input id="edit-bride-address" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs text-[#f3d373] mb-1">কনের বিশেষ উক্তি</label>
+            <input id="edit-bride-quote" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-sm" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">ডিভাইস থেকে কনের ছবি আপলোড</label>
+              <input id="edit-bride-photo-file" type="file" accept="image/*" class="w-full text-xs text-[#f5dec0] file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-[#d4af37] file:text-[#28040e] file:font-semibold" />
+            </div>
+            <div class="flex items-end">
+              <button id="clear-bride-photo-btn" type="button" class="px-3 py-2 rounded-xl bg-[#3b0615] border border-[#d4af37]/40 text-xs text-[#fce596] cursor-pointer">
+                ডিফল্ট পোর্ট্রেট ব্যবহার করুন
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs text-[#fce596] mb-1">মূল আমন্ত্রণ বার্তা</label>
+          <input id="edit-event-title" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+        </div>
+
+        <!-- Ceremonies Editor -->
+        <div class="rounded-2xl bg-[#26030c]/90 border border-[#e5be49]/35 p-4 space-y-3">
+          <h4 class="font-serif-bn font-bold text-sm sm:text-base text-[#fce596]">অনুষ্ঠানসমূহের সময়সূচি ও স্থান</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">গায়ে হলুদ সময়</label>
+              <input id="edit-holud-time" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-xs sm:text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">গায়ে হলুদ স্থান</label>
+              <input id="edit-holud-venue" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-xs sm:text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">আকদ ও বিবাহ সময়</label>
+              <input id="edit-wedding-time" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-xs sm:text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">আকদ ও বিবাহ স্থান</label>
+              <input id="edit-wedding-venue" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-xs sm:text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">বৌভাত সময়</label>
+              <input id="edit-boubhat-time" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-xs sm:text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs text-[#f3d373] mb-1">বৌভাত স্থান</label>
+              <input id="edit-boubhat-venue" type="text" class="w-full px-3 py-2 rounded-xl bg-[#1b0208] border border-[#d4af37]/40 text-[#fff6df] text-xs sm:text-sm" />
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs text-[#fce596] mb-1">মূল তারিখ ও সময়</label>
+            <input id="edit-datetime" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs text-[#fce596] mb-1">মূল ভেন্যুর নাম ও ঠিকানা</label>
+            <input id="edit-venue" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs text-[#fce596] mb-1">গুগল ম্যাপ লিংক</label>
+            <input id="edit-map-link" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs text-[#fce596] mb-1">যোগাযোগের নম্বর</label>
+            <input id="edit-contact" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs text-[#fce596] mb-1">আমন্ত্রণকারী পরিবারবর্গ</label>
+          <input id="edit-host-family" type="text" class="w-full px-3.5 py-2.5 rounded-xl bg-[#1b0208] border border-[#d4af37]/45 text-[#fff6df] text-sm" />
+        </div>
+
+        <!-- 5 Sequential Cars Customizer -->
+        <div class="pt-2">
+          <h4 class="font-serif-bn font-bold text-base text-[#fce596] mb-3">
+            সিরিয়াল মোতাবেক ৫টি ফুলসজ্জিত গাড়ির বার্তা
+          </h4>
+          <div id="edit-cars-container" class="space-y-3"></div>
+        </div>
+
+        <div class="sticky bottom-0 pt-4 pb-2 bg-gradient-to-t from-[#190207] via-[#190207]/95 to-transparent flex flex-wrap items-center justify-between gap-3">
+          <button
+            type="button"
+            id="copy-guest-link-editor-btn"
+            class="px-4 py-2.5 rounded-xl bg-[#4d081b] hover:bg-[#660c25] border border-[#e5be49]/60 text-[#fce596] text-xs sm:text-sm font-semibold cursor-pointer"
+          >
+            অতিথি ভিউ লিংক কপি করুন (View-Only)
+          </button>
+          <button
+            type="submit"
+            class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#d4af37] via-[#f4d476] to-[#b8891e] text-[#28040e] text-sm font-bold shadow-xl cursor-pointer"
+          >
+            সব পরিবর্তন সেভ করুন ✓
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Pure inline SVG data URI portraits (zero external network or CORS risk)
+      function createFallbackPortraitSvg(roleBengali, accentColor) {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="296" height="370" viewBox="0 0 296 370">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4e091c"/>
+              <stop offset="100%" stop-color="#22030b"/>
+            </linearGradient>
+            <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff0ad"/>
+              <stop offset="50%" stop-color="#d4af37"/>
+              <stop offset="100%" stop-color="#8c6713"/>
+            </linearGradient>
+          </defs>
+          <rect width="296" height="370" fill="url(#bg)"/>
+          <rect x="12" y="12" width="272" height="346" rx="18" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.7"/>
+          <circle cx="148" cy="136" r="54" fill="#f2d6b3" stroke="url(#gold)" stroke-width="3"/>
+          <path d="M104 122 Q148 76 192 122 Q186 92 148 86 Q110 92 104 122 Z" fill="${accentColor}"/>
+          <circle cx="130" cy="135" r="5" fill="#2b0c12"/>
+          <circle cx="166" cy="135" r="5" fill="#2b0c12"/>
+          <path d="M134 156 Q148 166 162 156" fill="none" stroke="#8a2c38" stroke-width="3" stroke-linecap="round"/>
+          <path d="M74 282 Q74 206 148 206 Q222 206 222 282 Z" fill="#6b0b25" stroke="url(#gold)" stroke-width="2.5"/>
+          <path d="M116 208 L148 242 L180 208" fill="none" stroke="url(#gold)" stroke-width="4"/>
+          <rect x="46" y="298" width="204" height="40" rx="12" fill="#1b0208" stroke="url(#gold)" stroke-width="1.5"/>
+          <text x="148" y="324" text-anchor="middle" fill="#ffe8a3" font-size="18" font-weight="bold" font-family="sans-serif">${roleBengali}</text>
+        </svg>`;
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+      }
+
+      const GROOM_FALLBACK_SVG = createFallbackPortraitSvg('বরের পোর্ট্রেট', '#2a161c');
+      const BRIDE_FALLBACK_SVG = createFallbackPortraitSvg('কনের পোর্ট্রেট', '#3a0a1b');
+
+      const DEFAULT_STATE = {
+        pin: '2026',
+        guestName: 'মেহেদী হাসান সাকিব',
+        groomName: 'তানভীর আহমেদ',
+        groomParents: 'আলহাজ্ব মাহবুবুর রহমান ও রওশন আরা বেগম',
+        groomBio: 'বিএসসি ইন সিভিল ইঞ্জিনিয়ারিং • সিনিয়র প্রজেক্ট ইঞ্জিনিয়ার',
+        groomAddress: 'বনানী, ঢাকা • স্থায়ী নিবাস: কুমিল্লা',
+        groomQuote: '“বিশ্বাস, শ্রদ্ধা আর ভালোবাসার বন্ধনে নতুন জীবনের শুভ সূচনা হোক।”',
+        groomPhoto: GROOM_FALLBACK_SVG,
+        brideName: 'নুসরাত জাহান',
+        brideParents: 'মো. কামরুজ্জামান চৌধুরী ও দিলরুবা ইয়াসমিন',
+        brideBio: 'এমবিএ ইন ফাইন্যান্স • কর্পোরেট অ্যাডভাইজর',
+        brideAddress: 'ধানমন্ডি, ঢাকা • স্থায়ী নিবাস: সিলেট',
+        brideQuote: '“দুটি মনের পবিত্র অঙ্গীকারে সাজুক আমাদের আগামীর সোনালী ভোর।”',
+        bridePhoto: BRIDE_FALLBACK_SVG,
+        eventTitle: 'আমাদের পরিবারে শুভ বিবাহ ও বরযাত্রার আনন্দঘন উৎসবে আপনার উপস্থিতি একান্ত কাম্য',
+        holudTime: 'বৃহস্পতিবার, ১৭ ডিসেম্বর ২০২৬ • সন্ধ্যা ৭:০০',
+        holudVenue: 'পারিবারিক প্রাঙ্গণ, বনানী, ঢাকা',
+        weddingTime: 'শুক্রবার, ১৮ ডিসেম্বর ২০২৬ • দুপুর ১:০০',
+        weddingVenue: 'রাজকীয় কনভেনশন হল, গুলশান অ্যাভিনিউ, ঢাকা',
+        boubhatTime: 'শনিবার, ১৯ ডিসেম্বর ২০২৬ • সন্ধ্যা ৭:৩০',
+        boubhatVenue: 'গ্র্যান্ড প্যালেস ব্যাংকুয়েট, উত্তরা, ঢাকা',
+        datetime: 'শুক্রবার, ১৮ ডিসেম্বর ২০২৬ • দুপুর ১:০০ ঘটিকা',
+        venue: 'রাজকীয় কনভেনশন হল, গুলশান অ্যাভিনিউ, ঢাকা',
+        mapLink: 'https://maps.google.com/?q=Gulshan+Avenue+Dhaka',
+        contact: 'যোগাযোগ: ০১৭১১-০০০০০০',
+        hostFamily: 'আহমেদ ও চৌধুরী পরিবারবর্গ',
+        cars: [
+          {
+            label: '১ম গাড়ি',
+            role: 'অগ্রদূত ফুলসজ্জিত মাইক্রো',
+            title: '১ম গাড়ি রাজকীয় বিয়ের গেটে পৌঁছেছে',
+            message: 'সাদা রজনীগন্ধা ও সোনালী ফিতায় সাজানো ১ম গাড়ি গেটে থেমে বরযাত্রীর শুভ আগমনের বার্তা দিচ্ছে।'
+          },
+          {
+            label: '২য় গাড়ি',
+            role: 'মুরুব্বি ও সম্মানিত অতিথি গাড়ি',
+            title: '২য় গাড়ি বিয়ের গেটে প্রবেশ করেছে',
+            message: 'লাল গোলাপ ও গাঁদা ফুলে শোভিত ২য় গাড়ি গেটের সামনে থেমে সম্মানিত অতিথিদের শুভেচ্ছা জানাচ্ছে।'
+          },
+          {
+            label: '৩য় গাড়ি',
+            role: 'আনন্দ-উৎসবের মাইক্রো গাড়ি',
+            title: '৩য় গাড়ি গেটের সামনে উপস্থিত',
+            message: 'রঙিন ফুলের মালায় সজ্জিত ৩য় গাড়ি বিয়ের গেটে থেমে উৎসবের আনন্দ আরও বাড়িয়ে তুলছে।'
+          },
+          {
+            label: '৪র্থ গাড়ি',
+            role: 'শুভকামনা ও উপহারবাহী গাড়ি',
+            title: '৪র্থ গাড়ি বিয়ের গেটে থেমেছে',
+            message: 'রাজকীয় কারুকাজ ও তাজা ফুলে সাজানো ৪র্থ গাড়ি গেটে পৌঁছে নবদম্পতির জন্য শুভকামনা বয়ে আনছে।'
+          },
+          {
+            label: '৫ম গাড়ি',
+            role: 'বর ও বরযাত্রীর মূল সমাপনী গাড়ি',
+            title: '৫ম গাড়ি রাজকীয় বিয়ের গেটে পৌঁছেছে',
+            message: 'সবচেয়ে বর্ণিল ফুলে সাজানো ৫ম গাড়ি গেটে থেমে বরযাত্রীর পূর্ণাঙ্গ আগমন ও মহা উৎসবের সূচনা করছে।'
+          }
+        ]
+      };
+
+      const STORAGE_KEY = 'royal_wedding_card_state_v2';
+
+      function byId(id) {
+        return document.getElementById(id);
+      }
+
+      function setText(id, val) {
+        const el = byId(id);
+        if (el) el.textContent = val || '';
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function setLabeledDetail(id, label, value) {
+        const el = byId(id);
+        if (!el) return;
+        el.innerHTML = `<span class="text-[#e5be49] font-semibold">${escapeHtml(label)}:</span> ${escapeHtml(value)}`;
+      }
+
+      function safeBase64DecodeUtf8(b64) {
+        const binStr = atob(b64);
+        const bytes = new Uint8Array(binStr.length);
+        for (let i = 0; i < binStr.length; i++) {
+          bytes[i] = binStr.charCodeAt(i);
+        }
+        return new TextDecoder().decode(bytes);
+      }
+
+      function safeBase64EncodeUtf8(str) {
+        const bytes = new TextEncoder().encode(str);
+        let binStr = '';
+        for (let i = 0; i < bytes.length; i++) {
+          binStr += String.fromCharCode(bytes[i]);
+        }
+        return btoa(binStr);
+      }
+
+      function loadInitialState() {
+        let state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && typeof parsed === 'object') {
+              state = {
+                ...state,
+                ...parsed,
+                cars: Array.isArray(parsed.cars) && parsed.cars.length === 5 ? parsed.cars : state.cars
+              };
+            }
+          }
+        } catch (err) {
+          console.warn('Storage read fallback:', err);
+        }
+
+        let isStrictGuestView = false;
+        try {
+          const params = new URLSearchParams(window.location.search || '');
+          const urlGuest = params.get('to');
+          const urlData = params.get('d');
+          isStrictGuestView = params.get('view') === '1' || params.get('guest') === '1';
+
+          if (urlData) {
+            const decoded = JSON.parse(safeBase64DecodeUtf8(urlData));
+            if (decoded && typeof decoded === 'object') {
+              if (decoded.g) state.groomName = decoded.g;
+              if (decoded.gp) state.groomParents = decoded.gp;
+              if (decoded.gb) state.groomBio = decoded.gb;
+              if (decoded.ga) state.groomAddress = decoded.ga;
+              if (decoded.gq) state.groomQuote = decoded.gq;
+              if (decoded.b) state.brideName = decoded.b;
+              if (decoded.bp) state.brideParents = decoded.bp;
+              if (decoded.bb) state.brideBio = decoded.bb;
+              if (decoded.ba) state.brideAddress = decoded.ba;
+              if (decoded.bq) state.brideQuote = decoded.bq;
+              if (decoded.t) state.eventTitle = decoded.t;
+              if (decoded.ht) state.holudTime = decoded.ht;
+              if (decoded.hv) state.holudVenue = decoded.hv;
+              if (decoded.wt) state.weddingTime = decoded.wt;
+              if (decoded.wv) state.weddingVenue = decoded.wv;
+              if (decoded.bt) state.boubhatTime = decoded.bt;
+              if (decoded.bv) state.boubhatVenue = decoded.bv;
+              if (decoded.dt) state.datetime = decoded.dt;
+              if (decoded.v) state.venue = decoded.v;
+              if (decoded.ml) state.mapLink = decoded.ml;
+              if (decoded.ct) state.contact = decoded.ct;
+              if (decoded.hf) state.hostFamily = decoded.hf;
+              if (Array.isArray(decoded.c) && decoded.c.length === 5) {
+                decoded.c.forEach((msg, i) => {
+                  if (msg && state.cars[i]) state.cars[i].message = msg;
+                });
+              }
+            }
+          }
+
+          if (urlGuest && urlGuest.trim()) {
+            state.guestName = urlGuest.trim();
+          }
+        } catch (err) {
+          console.warn('Query param parse fallback:', err);
+        }
+
+        return { state, isStrictGuestView };
+      }
+
+      const loaded = loadInitialState();
+      let appState = loaded.state;
+      const isStrictGuestView = loaded.isStrictGuestView;
+      let isEditorUnlocked = false;
+      let currentCarIndex = 0;
+      let autoPlayTimer = null;
+      let envelopeOpened = false;
+
+      if (isStrictGuestView) {
+        const editorBtn = byId('open-editor-btn');
+        if (editorBtn) editorBtn.classList.add('hidden');
+        const badge = byId('mode-badge');
+        if (badge) badge.textContent = 'অতিথি আমন্ত্রণ (View-Only)';
+      }
+
+      let toastTimeout = null;
+      function showToast(message) {
+        try {
+          const banner = byId('toast-banner');
+          const textEl = byId('toast-text');
+          if (!banner || !textEl) return;
+          textEl.textContent = message;
+          banner.classList.remove('hidden');
+          clearTimeout(toastTimeout);
+          toastTimeout = setTimeout(() => {
+            banner.classList.add('hidden');
+          }, 3200);
+        } catch (_) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+        } catch (err) {
+          console.warn('Storage write skipped:', err);
+        }
+      }
+
+      function applyPortraitSafe(imgId, src, fallbackSvg) {
+        const img = byId(imgId);
+        if (!img) return;
+        img.onerror = function () {
+          this.onerror = null;
+          this.src = fallbackSvg;
+        };
+        img.src = src || fallbackSvg;
+      }
+
+      function renderInvitation() {
+        try {
+          setText('envelope-guest-preview', appState.guestName);
+          setText('revealed-guest-name', appState.guestName);
+          setText('revealed-event-title', appState.eventTitle);
+
+          // Groom
+          setText('groom-detail-name', appState.groomName);
+          setLabeledDetail('groom-parents', 'পিতা ও মাতা', appState.groomParents);
+          setLabeledDetail('groom-bio', 'শিক্ষা ও পরিচয়', appState.groomBio);
+          setLabeledDetail('groom-address', 'ঠিকানা', appState.groomAddress);
+          setText('groom-quote', appState.groomQuote);
+          applyPortraitSafe('groom-photo-img', appState.groomPhoto, GROOM_FALLBACK_SVG);
+
+          // Bride
+          setText('bride-detail-name', appState.brideName);
+          setLabeledDetail('bride-parents', 'পিতা ও মাতা', appState.brideParents);
+          setLabeledDetail('bride-bio', 'শিক্ষা ও পরিচয়', appState.brideBio);
+          setLabeledDetail('bride-address', 'ঠিকানা', appState.brideAddress);
+          setText('bride-quote', appState.brideQuote);
+          applyPortraitSafe('bride-photo-img', appState.bridePhoto, BRIDE_FALLBACK_SVG);
+
+          // Main card & ceremonies
+          setText('card-groom-name', appState.groomName);
+          setText('card-bride-name', appState.brideName);
+          setText('card-subtitle', appState.eventTitle);
+          setText('ceremony-holud-time', appState.holudTime);
+          setText('ceremony-holud-venue', appState.holudVenue);
+          setText('ceremony-wedding-time', appState.weddingTime);
+          setText('ceremony-wedding-venue', appState.weddingVenue);
+          setText('ceremony-boubhat-time', appState.boubhatTime);
+          setText('ceremony-boubhat-venue', appState.boubhatVenue);
+          setText('card-datetime', appState.datetime);
+          setText('card-venue', appState.venue);
+
+          const mapEl = byId('card-map-link');
+          if (mapEl) mapEl.href = appState.mapLink || 'https://maps.google.com';
+
+          setText('card-contact', appState.contact);
+          setText('card-host-family', appState.hostFamily);
+
+          renderCarPills();
+          updateCarStage(currentCarIndex);
+        } catch (err) {
+          console.error('Render error:', err);
+        }
+      }
+
+      function renderCarPills() {
+        const pillsContainer = byId('car-pills');
+        if (!pillsContainer) return;
+        pillsContainer.innerHTML = '';
+        appState.cars.forEach((car, index) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = index === currentCarIndex;
+          btn.className = `px-2 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer truncate ${
+            active
+              ? 'bg-gradient-to-r from-[#d4af37] to-[#f4d476] text-[#28040e] border-[#fff0b3] shadow-md'
+              : 'bg-[#26030c]/80 text-[#f3dca8] border-[#d4af37]/30 hover:border-[#d4af37]/70'
+          }`;
+          btn.textContent = car.label;
+          btn.addEventListener('click', () => {
+            stopAutoPlay();
+            currentCarIndex = index;
+            updateCarStage(currentCarIndex);
+          });
+          pillsContainer.appendChild(btn);
+        });
+      }
+
+      function updateCarStage(index) {
+        try {
+          const car = appState.cars[index] || appState.cars[0];
+          const bengaliDigits = ['১', '২', '৩', '৪', '৫'];
+          const digit = bengaliDigits[index] || String(index + 1);
+          setText('car-badge-number', digit);
+          setText('car-step-counter', `গাড়ি ${digit} / ৫`);
+
+          const carEl = byId('sequential-car');
+          if (carEl) {
+            carEl.classList.remove('parked-at-gate');
+            carEl.style.transition = 'none';
+            carEl.style.left = '-215px';
+            setText('stage-status-label', `${car.label} বিয়ের গেটের দিকে এগিয়ে আসছে...`);
+            setText('active-car-status', 'গেটের দিকে যাত্রা করছে...');
+
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => {
+                const parentWidth = carEl.parentElement ? carEl.parentElement.clientWidth : 700;
+                const gateReserve = parentWidth < 640 ? 128 : 172;
+                const carWidth = parentWidth < 640 ? 165 : 196;
+                const stopLeft = Math.max(16, parentWidth - gateReserve - carWidth - 10);
+
+                carEl.style.width = `${carWidth}px`;
+                carEl.style.transition = 'left 1.35s cubic-bezier(0.22, 0.88, 0.32, 1)';
+                carEl.style.left = `${stopLeft}px`;
+
+                setTimeout(() => {
+                  if (currentCarIndex === index) {
+                    carEl.classList.add('parked-at-gate');
+                    setText('stage-status-label', `${car.label} বিয়ের গেটে থেমেছে`);
+                    setText('active-car-status', 'বিয়ের গেটের সামনে উপস্থিত');
+                  }
+                }, 1360);
+              });
+            });
+          }
+
+          setText('active-car-tag', `${car.label} • ${car.role}`);
+          setText('active-car-title', car.title);
+          setText('active-car-message', car.message);
+          renderCarPills();
+        } catch (err) {
+          console.error('Car stage update error:', err);
+        }
+      }
+
+      function launchBalloons(count = 26) {
+        try {
+          const balloonLayer = byId('balloon-layer');
+          if (!balloonLayer) return;
+          const palette = [
+            { main: '#f6d365', shade: '#8f6712' },
+            { main: '#ff5e7e', shade: '#8a1432' },
+            { main: '#fff3c4', shade: '#b58d24' },
+            { main: '#ff9ebb', shade: '#8e2449' },
+            { main: '#ffd166', shade: '#9c6610' }
+          ];
+
+          for (let i = 0; i < count; i++) {
+            const item = document.createElement('div');
+            item.className = 'balloon-item';
+
+            const color = palette[i % palette.length];
+            const size = 34 + Math.floor(Math.random() * 24);
+            const leftPct = 4 + Math.random() * 90;
+            const dur = (4.4 + Math.random() * 2.8).toFixed(2) + 's';
+            const delay = (Math.random() * 1.15).toFixed(2) + 's';
+            const sway = ((Math.random() > 0.5 ? 1 : -1) * (20 + Math.random() * 45)).toFixed(0) + 'px';
+            const rotStart = ((Math.random() - 0.5) * 18).toFixed(1) + 'deg';
+            const rotMid = ((Math.random() - 0.5) * 24).toFixed(1) + 'deg';
+
+            item.style.left = `${leftPct}%`;
+            item.style.animationDelay = delay;
+            item.style.setProperty('--dur', dur);
+            item.style.setProperty('--size', `${size}px`);
+            item.style.setProperty('--b-color', color.main);
+            item.style.setProperty('--b-shade', color.shade);
+            item.style.setProperty('--sway', sway);
+            item.style.setProperty('--rot-start', rotStart);
+            item.style.setProperty('--rot-mid', rotMid);
+
+            const bulb = document.createElement('div');
+            bulb.className = 'balloon-bulb';
+
+            const string = document.createElement('div');
+            string.className = 'balloon-string';
+
+            item.appendChild(bulb);
+            item.appendChild(string);
+            balloonLayer.appendChild(item);
+
+            setTimeout(() => {
+              item.remove();
+            }, 8200);
+          }
+        } catch (err) {
+          console.warn('Balloon animation skipped:', err);
+        }
+      }
+
+      function openEnvelopeSequence() {
+        const envelopeEl = byId('royal-envelope');
+        const ctaBtn = byId('open-envelope-cta');
+        const envelopeStage = byId('envelope-stage');
+        const invitationExperience = byId('invitation-experience');
+
+        if (envelopeOpened) {
+          launchBalloons(16);
+          return;
+        }
+        envelopeOpened = true;
+        if (envelopeEl) envelopeEl.classList.add('opened');
+        if (ctaBtn) ctaBtn.textContent = 'খাম খোলা হয়েছে — বেলুন উড়ছে 🎈';
+        launchBalloons(30);
+
+        setTimeout(() => {
+          if (envelopeStage) envelopeStage.classList.add('hidden');
+          if (invitationExperience) {
+            invitationExperience.classList.remove('hidden');
+            invitationExperience.classList.add('flex');
+          }
+          currentCarIndex = 0;
+          updateCarStage(0);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }, 1250);
+      }
+
+      const envelopeEl = byId('royal-envelope');
+      if (envelopeEl) {
+        envelopeEl.addEventListener('click', openEnvelopeSequence);
+        envelopeEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openEnvelopeSequence();
+          }
+        });
+      }
+
+      const openCta = byId('open-envelope-cta');
+      if (openCta) openCta.addEventListener('click', openEnvelopeSequence);
+
+      function stopAutoPlay() {
+        if (autoPlayTimer) {
+          clearInterval(autoPlayTimer);
+          autoPlayTimer = null;
+          setText('auto-play-cars-btn', 'অটো সিরিয়াল চালু');
+        }
+      }
+
+      const nextCarBtn = byId('next-car-btn');
+      if (nextCarBtn) {
+        nextCarBtn.addEventListener('click', () => {
+          stopAutoPlay();
+          currentCarIndex = (currentCarIndex + 1) % appState.cars.length;
+          updateCarStage(currentCarIndex);
+          if (currentCarIndex === 4) launchBalloons(14);
+        });
+      }
+
+      const prevCarBtn = byId('prev-car-btn');
+      if (prevCarBtn) {
+        prevCarBtn.addEventListener('click', () => {
+          stopAutoPlay();
+          currentCarIndex = (currentCarIndex - 1 + appState.cars.length) % appState.cars.length;
+          updateCarStage(currentCarIndex);
+        });
+      }
+
+      const autoPlayBtn = byId('auto-play-cars-btn');
+      if (autoPlayBtn) {
+        autoPlayBtn.addEventListener('click', () => {
+          if (autoPlayTimer) {
+            stopAutoPlay();
+            showToast('অটো সিরিয়াল বিরতি দেওয়া হয়েছে');
+            return;
+          }
+          autoPlayBtn.textContent = 'অটো সিরিয়াল বন্ধ করুন';
+          showToast('১ম থেকে ৫ম গাড়ি সিরিয়াল মোতাবেক আসছে');
+          currentCarIndex = 0;
+          updateCarStage(0);
+          autoPlayTimer = setInterval(() => {
+            if (currentCarIndex < appState.cars.length - 1) {
+              currentCarIndex += 1;
+              updateCarStage(currentCarIndex);
+              if (currentCarIndex === 4) launchBalloons(16);
+            } else {
+              stopAutoPlay();
+            }
+          }, 3200);
+        });
+      }
+
+      const replayBtn = byId('replay-btn');
+      if (replayBtn) {
+        replayBtn.addEventListener('click', () => {
+          stopAutoPlay();
+          envelopeOpened = false;
+          if (envelopeEl) envelopeEl.classList.remove('opened');
+          setText('open-envelope-cta', 'খামটি খুলতে ক্লিক করুন ✦');
+          const inv = byId('invitation-experience');
+          const envStage = byId('envelope-stage');
+          if (inv) {
+            inv.classList.add('hidden');
+            inv.classList.remove('flex');
+          }
+          if (envStage) envStage.classList.remove('hidden');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      document.querySelectorAll('.rsvp-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const choice = btn.getAttribute('data-rsvp');
+          document.querySelectorAll('.rsvp-btn').forEach((b) => {
+            b.classList.remove('bg-gradient-to-r', 'from-[#d4af37]', 'to-[#f4d476]', 'text-[#28040e]', 'font-bold');
+          });
+          btn.classList.add('bg-gradient-to-r', 'from-[#d4af37]', 'to-[#f4d476]', 'text-[#28040e]', 'font-bold');
+          setText('rsvp-status-text', `${appState.guestName} — আপনার মতামত: "${choice}"`);
+          showToast(`"${choice}" নির্বাচন করা হয়েছে`);
+        });
+      });
+
+      document.querySelectorAll('.tilt-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          if (window.innerWidth < 768) return;
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = `perspective(1000px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+        });
+      });
+
+      // PIN & Editor Drawer
+      const pinModal = byId('pin-modal');
+      const editorDrawer = byId('editor-drawer');
+
+      function openPinOrEditor() {
+        if (isStrictGuestView) {
+          showToast('এটি অতিথি ভিউ লিংক (View-Only)');
+          return;
+        }
+        if (isEditorUnlocked) {
+          populateEditorForm();
+          if (editorDrawer) {
+            editorDrawer.classList.remove('hidden');
+            editorDrawer.classList.add('flex');
+          }
+        } else {
+          const errEl = byId('pin-error-msg');
+          const inputEl = byId('editor-pin-input');
+          if (errEl) errEl.classList.add('hidden');
+          if (inputEl) inputEl.value = '';
+          if (pinModal) {
+            pinModal.classList.remove('hidden');
+            pinModal.classList.add('flex');
+          }
+          setTimeout(() => {
+            if (inputEl) inputEl.focus();
+          }, 60);
+        }
+      }
+
+      const openEditorBtn = byId('open-editor-btn');
+      if (openEditorBtn) openEditorBtn.addEventListener('click', openPinOrEditor);
+
+      const closePinBtn = byId('close-pin-modal');
+      if (closePinBtn) {
+        closePinBtn.addEventListener('click', () => {
+          if (pinModal) {
+            pinModal.classList.add('hidden');
+            pinModal.classList.remove('flex');
+          }
+        });
+      }
+
+      const cancelPinBtn = byId('cancel-pin-btn');
+      if (cancelPinBtn) {
+        cancelPinBtn.addEventListener('click', () => {
+          if (pinModal) {
+            pinModal.classList.add('hidden');
+            pinModal.classList.remove('flex');
+          }
+        });
+      }
+
+      const pinForm = byId('pin-form');
+      if (pinForm) {
+        pinForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const inputEl = byId('editor-pin-input');
+          const errEl = byId('pin-error-msg');
+          const entered = inputEl ? inputEl.value.trim() : '';
+          if (entered === appState.pin) {
+            isEditorUnlocked = true;
+            const badge = byId('mode-badge');
+            if (badge) {
+              badge.textContent = 'এডিটর মোড সক্রিয় (শুধু আপনি)';
+              badge.className = 'px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-emerald-950/90 border border-emerald-400/60 text-emerald-200';
+            }
+            if (pinModal) {
+              pinModal.classList.add('hidden');
+              pinModal.classList.remove('flex');
+            }
+            populateEditorForm();
+            if (editorDrawer) {
+              editorDrawer.classList.remove('hidden');
+              editorDrawer.classList.add('flex');
+            }
+            showToast('এডিটর প্যানেল আনলক হয়েছে');
+          } else if (errEl) {
+            errEl.classList.remove('hidden');
+          }
+        });
+      }
+
+      const closeEditorBtn = byId('close-editor-btn');
+      if (closeEditorBtn) {
+        closeEditorBtn.addEventListener('click', () => {
+          if (editorDrawer) {
+            editorDrawer.classList.add('hidden');
+            editorDrawer.classList.remove('flex');
+          }
+        });
+      }
+
+      function setInputValue(id, val) {
+        const el = byId(id);
+        if (el) el.value = val || '';
+      }
+
+      function getInputValue(id, fallback = '') {
+        const el = byId(id);
+        return el && typeof el.value === 'string' ? el.value.trim() : fallback;
+      }
+
+      function populateEditorForm() {
+        setInputValue('edit-guest-name', appState.guestName);
+        setInputValue('edit-pin', appState.pin);
+        setInputValue('edit-groom-name', appState.groomName);
+        setInputValue('edit-groom-parents', appState.groomParents);
+        setInputValue('edit-groom-bio', appState.groomBio);
+        setInputValue('edit-groom-address', appState.groomAddress);
+        setInputValue('edit-groom-quote', appState.groomQuote);
+
+        setInputValue('edit-bride-name', appState.brideName);
+        setInputValue('edit-bride-parents', appState.brideParents);
+        setInputValue('edit-bride-bio', appState.brideBio);
+        setInputValue('edit-bride-address', appState.brideAddress);
+        setInputValue('edit-bride-quote', appState.brideQuote);
+
+        setInputValue('edit-event-title', appState.eventTitle);
+        setInputValue('edit-holud-time', appState.holudTime);
+        setInputValue('edit-holud-venue', appState.holudVenue);
+        setInputValue('edit-wedding-time', appState.weddingTime);
+        setInputValue('edit-wedding-venue', appState.weddingVenue);
+        setInputValue('edit-boubhat-time', appState.boubhatTime);
+        setInputValue('edit-boubhat-venue', appState.boubhatVenue);
+        setInputValue('edit-datetime', appState.datetime);
+        setInputValue('edit-venue', appState.venue);
+        setInputValue('edit-map-link', appState.mapLink);
+        setInputValue('edit-contact', appState.contact);
+        setInputValue('edit-host-family', appState.hostFamily);
+
+        const carsContainer = byId('edit-cars-container');
+        if (carsContainer) {
+          carsContainer.innerHTML = '';
+          appState.cars.forEach((car, idx) => {
+            const box = document.createElement('div');
+            box.className = 'rounded-2xl bg-[#1d0209]/90 border border-[#d4af37]/35 p-3.5 space-y-2';
+            box.innerHTML = `
+              <div class="text-xs font-bold text-[#fce596]">${escapeHtml(car.label)} (${escapeHtml(car.role)})</div>
+              <input type="text" data-car-title="${idx}" value="${escapeHtml(car.title)}" placeholder="গাড়ির শিরোনাম"
+                class="w-full px-3 py-2 rounded-lg bg-[#140106] border border-[#d4af37]/30 text-[#fff6df] text-xs sm:text-sm" />
+              <input type="text" data-car-msg="${idx}" value="${escapeHtml(car.message)}" placeholder="গেটে থামার পর যে বার্তা দেখাবে"
+                class="w-full px-3 py-2 rounded-lg bg-[#140106] border border-[#d4af37]/30 text-[#fff6df] text-xs sm:text-sm" />
+            `;
+            carsContainer.appendChild(box);
+          });
+        }
+      }
+
+      function bindFileUpload(fileId, stateKey) {
+        const fileEl = byId(fileId);
+        if (!fileEl) return;
+        fileEl.addEventListener('change', (e) => {
+          try {
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+              if (typeof reader.result === 'string') {
+                appState[stateKey] = reader.result;
+                saveState();
+                renderInvitation();
+                showToast('পোর্ট্রেট ছবি আপডেট হয়েছে');
+              }
+            };
+            reader.readAsDataURL(file);
+          } catch (err) {
+            console.warn('File upload fallback:', err);
+          }
+        });
+      }
+
+      bindFileUpload('edit-groom-photo-file', 'groomPhoto');
+      bindFileUpload('edit-bride-photo-file', 'bridePhoto');
+
+      const clearGroomBtn = byId('clear-groom-photo-btn');
+      if (clearGroomBtn) {
+        clearGroomBtn.addEventListener('click', () => {
+          appState.groomPhoto = GROOM_FALLBACK_SVG;
+          saveState();
+          renderInvitation();
+          showToast('বরের ডিফল্ট পোর্ট্রেট সেট হয়েছে');
+        });
+      }
+
+      const clearBrideBtn = byId('clear-bride-photo-btn');
+      if (clearBrideBtn) {
+        clearBrideBtn.addEventListener('click', () => {
+          appState.bridePhoto = BRIDE_FALLBACK_SVG;
+          saveState();
+          renderInvitation();
+          showToast('কনের ডিফল্ট পোর্ট্রেট সেট হয়েছে');
+        });
+      }
+
+      const resetBtn = byId('reset-default-btn');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+          saveState();
+          populateEditorForm();
+          renderInvitation();
+          showToast('ডিফল্ট তথ্য লোড করা হয়েছে');
+        });
+      }
+
+      const editorForm = byId('editor-form');
+      if (editorForm) {
+        editorForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          appState.guestName = getInputValue('edit-guest-name', DEFAULT_STATE.guestName);
+          appState.pin = getInputValue('edit-pin', DEFAULT_STATE.pin);
+
+          appState.groomName = getInputValue('edit-groom-name', DEFAULT_STATE.groomName);
+          appState.groomParents = getInputValue('edit-groom-parents', DEFAULT_STATE.groomParents);
+          appState.groomBio = getInputValue('edit-groom-bio', DEFAULT_STATE.groomBio);
+          appState.groomAddress = getInputValue('edit-groom-address', DEFAULT_STATE.groomAddress);
+          appState.groomQuote = getInputValue('edit-groom-quote', DEFAULT_STATE.groomQuote);
+
+          appState.brideName = getInputValue('edit-bride-name', DEFAULT_STATE.brideName);
+          appState.brideParents = getInputValue('edit-bride-parents', DEFAULT_STATE.brideParents);
+          appState.brideBio = getInputValue('edit-bride-bio', DEFAULT_STATE.brideBio);
+          appState.brideAddress = getInputValue('edit-bride-address', DEFAULT_STATE.brideAddress);
+          appState.brideQuote = getInputValue('edit-bride-quote', DEFAULT_STATE.brideQuote);
+
+          appState.eventTitle = getInputValue('edit-event-title', DEFAULT_STATE.eventTitle);
+          appState.holudTime = getInputValue('edit-holud-time', DEFAULT_STATE.holudTime);
+          appState.holudVenue = getInputValue('edit-holud-venue', DEFAULT_STATE.holudVenue);
+          appState.weddingTime = getInputValue('edit-wedding-time', DEFAULT_STATE.weddingTime);
+          appState.weddingVenue = getInputValue('edit-wedding-venue', DEFAULT_STATE.weddingVenue);
+          appState.boubhatTime = getInputValue('edit-boubhat-time', DEFAULT_STATE.boubhatTime);
+          appState.boubhatVenue = getInputValue('edit-boubhat-venue', DEFAULT_STATE.boubhatVenue);
+          appState.datetime = getInputValue('edit-datetime', DEFAULT_STATE.datetime);
+          appState.venue = getInputValue('edit-venue', DEFAULT_STATE.venue);
+          appState.mapLink = getInputValue('edit-map-link', DEFAULT_STATE.mapLink);
+          appState.contact = getInputValue('edit-contact', DEFAULT_STATE.contact);
+          appState.hostFamily = getInputValue('edit-host-family', DEFAULT_STATE.hostFamily);
+
+          document.querySelectorAll('[data-car-title]').forEach((input) => {
+            const i = Number(input.getAttribute('data-car-title'));
+            if (appState.cars[i] && input.value.trim()) {
+              appState.cars[i].title = input.value.trim();
+            }
+          });
+
+          document.querySelectorAll('[data-car-msg]').forEach((input) => {
+            const i = Number(input.getAttribute('data-car-msg'));
+            if (appState.cars[i] && input.value.trim()) {
+              appState.cars[i].message = input.value.trim();
+            }
+          });
+
+          saveState();
+          renderInvitation();
+          if (editorDrawer) {
+            editorDrawer.classList.add('hidden');
+            editorDrawer.classList.remove('flex');
+          }
+          showToast('সব পরিবর্তন সফলভাবে সেভ হয়েছে');
+        });
+      }
+
+      function buildGuestShareLink() {
+        try {
+          const compact = {
+            g: appState.groomName,
+            gp: appState.groomParents,
+            gb: appState.groomBio,
+            ga: appState.groomAddress,
+            gq: appState.groomQuote,
+            b: appState.brideName,
+            bp: appState.brideParents,
+            bb: appState.brideBio,
+            ba: appState.brideAddress,
+            bq: appState.brideQuote,
+            t: appState.eventTitle,
+            ht: appState.holudTime,
+            hv: appState.holudVenue,
+            wt: appState.weddingTime,
+            wv: appState.weddingVenue,
+            bt: appState.boubhatTime,
+            bv: appState.boubhatVenue,
+            dt: appState.datetime,
+            v: appState.venue,
+            ml: appState.mapLink,
+            ct: appState.contact,
+            hf: appState.hostFamily,
+            c: appState.cars.map((c) => c.message)
+          };
+          const encoded = safeBase64EncodeUtf8(JSON.stringify(compact));
+          const url = new URL(window.location.href);
+          url.searchParams.set('view', '1');
+          url.searchParams.set('guest', '1');
+          url.searchParams.set('to', appState.guestName);
+          url.searchParams.set('d', encoded);
+          return url.toString();
+        } catch (_) {
+          return window.location.href;
+        }
+      }
+
+      function copyToClipboard(text) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast('অতিথি ভিউ লিংক (View-Only) কপি হয়েছে');
+        } catch (_) {
+          showToast('লিংক কপি করা যায়নি, অ্যাড্রেস বার থেকে লিংক নিন');
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      const quickCopyBtn = byId('copy-guest-link-quick-btn');
+      if (quickCopyBtn) quickCopyBtn.addEventListener('click', () => copyToClipboard(buildGuestShareLink()));
+
+      const editorCopyBtn = byId('copy-guest-link-editor-btn');
+      if (editorCopyBtn) editorCopyBtn.addEventListener('click', () => copyToClipboard(buildGuestShareLink()));
+
+      renderInvitation();
+    })();
+  </script>
+</body>
+</html>
